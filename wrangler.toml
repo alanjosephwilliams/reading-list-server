@@ -1,0 +1,7 @@
+name = "poke-reading-list-mcp"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "READING_LIST_KV"
+id = "73187db4725f466f8106d393abcb1fc8"
